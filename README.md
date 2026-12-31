@@ -39,7 +39,7 @@
 <h2 align="center">A year of commits</h2>
 
 <p align="center">
-  <img src="assets/skyline.svg" width="100%" alt="My GitHub contributions over the last year, drawn as an isometric city" />
+  <img src="https://raw.githubusercontent.com/HarmanPreet-Singh-XYT/HarmanPreet-Singh-XYT/skyline/skyline.svg" width="100%" alt="My GitHub contributions over the last year, drawn as an isometric city" />
 </p>
 
 <h2 align="center">Toolbox</h2>

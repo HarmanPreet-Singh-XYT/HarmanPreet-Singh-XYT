@@ -14,10 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/skyline.py
-      - name: Commit if it changed
+      # main requires pull requests, so the picture is published to its own one-commit branch.
+      - name: Publish to the skyline branch
         run: |
-          git diff --quiet -- assets/skyline.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh skyline" assets/skyline.svg
-          git push
+          blob=$(git hash-object -w assets/skyline.svg)
+          tree=$(printf '100644 blob %s\tskyline.svg\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "Refresh skyline")
+          git push -f origin "${commit}:refs/heads/skyline"
