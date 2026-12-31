@@ -1,85 +1,78 @@
-# Harmanpreet Singh
-
-**Full-Stack Developer · AI/ML Engineer · Hackathon Winner**
-
-Building production systems that ship to real users — from AI agent architectures to cross-platform desktop apps with 1,000+ active users.
-
-📍 Oshawa, ON &nbsp;|&nbsp; 📧 harman@harmanita.com &nbsp;|&nbsp; 🌐 [Portfolio](https://harman.vercel.app) &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com/in/harman-developer)
-
----
-
-### 🏆 Hackathon Wins
-
-| Event | Project | Result |
-|-------|---------|--------|
-| **Hack Canada 2026** | [CoCivil](https://devpost.com) — AI copilot for civil engineers | 🥇 Google "Build with AI" Winner (500+ hackers) |
-| **MUES Hackathon** | Real-time collaborative WebSocket platform | 🥇 1st Place |
-| **Anthropic Hackathon (Toronto)** | [ScholarMatch AI](https://github.com/harmanpreet-singh-xyt) — 7-agent LangGraph system | 🏅 Honorable Mention |
-
----
-
-### 🔧 Featured Projects
-
-**[CodiLay](https://github.com/HarmanPreet-Singh-XYT/codilay) — AI Codebase Documentation Agent**
-> 25,000+ line Python CLI agent that autonomously reads unfamiliar codebases and generates structured documentation. Engineered parallel workers with hallucination guards achieving 3–8x speedup. Full-stack web UI with 3-layer chat system and 500+ passing tests.
->
-> `Python` `FastAPI` `LLM Agents` `TF-IDF` `D3.js`
-
-**[Scolect](https://github.com/HarmanPreet-Singh-XYT/Scolect-ScreenTimeApp) — Screen Time & App Usage Tracker**
-> Cross-platform desktop app shipped to **1,000+ active users** via Microsoft Store. High-performance C++ monitoring kernel with sub-1% CPU overhead. Go/Gin REST API backend with PostgreSQL, supporting 10+ languages.
->
-> `C++` `Go/Gin` `PostgreSQL` `Flutter` `Swift`
-
-**[CoCivil](https://github.com/HarmanPreet-Singh-XYT/CoCivil-AI-Powered-Civil-Development-Platform) — Site Feasibility Copilot**
-> Google "Build with AI" winner — turns zoning by-laws into instant feasibility insights. PostGIS geospatial backend, 3D building visualization with Three.js, and deterministic compliance engine constraining LLM outputs to verified policy data.
->
-> `Python` `FastAPI` `PostGIS` `Three.js` `MapLibre GL JS`
-
-**[ScholarMatch AI](https://github.com/HarmanPreet-Singh-XYT/Anthropic_Hackathon_2025) — Multi-Agent Scholarship Matcher**
-> 7 specialized LangGraph agents with fault-isolated REST communication and WebSocket streaming. RAG pipeline with ChromaDB achieving 80% semantic precision. OAuth 2.0 + Stripe billing.
->
-> `Python` `LangGraph` `RAG` `ChromaDB` `React.js` `PostgreSQL`
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**
-`JavaScript` `TypeScript` `Python` `C/C++` `Go` `SQL` `Swift` `Java`
-
-**Frontend**
-`React.js` `Next.js` `Tailwind CSS` `SASS` `React Native` `Flutter`
-
-**Backend & APIs**
-`Node.js` `Express` `FastAPI` `Flask` `Django` `Go/Gin` `WebSockets`
-
-**AI/ML**
-`LangGraph` `LangChain` `RAG` `ChromaDB` `Scikit-Learn` `Transformers` `Computer Vision`
-
-**Databases**
-`PostgreSQL` `PostGIS` `MongoDB` `MySQL` `Redis` `Supabase` `Firestore`
-
-**Cloud & DevOps**
-`AWS (S3, EC2, Lambda)` `GCP` `Docker` `CI/CD` `Prometheus` `Grafana` `Kubernetes`
-
----
-
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats-delta-cyan-89.vercel.app/api?username=harmanpreet-singh-xyt&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+<p align="center">
+  <a href="https://harmanita.com"><picture><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg" /><img src="assets/hero.svg" width="100%" alt="Harmanpreet Singh, software engineer building full-stack and AI products. Open to new opportunities in the Toronto area." /></picture></a>
 </p>
 
-<p>
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=harmanpreet-singh-xyt&theme=default&hide_border=true" alt="GitHub Streak" />
+<p align="center">
+  <a href="https://harmanita.com"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1jX4W21p3_j8Vtft8YrXpEliM9pKTVOen/view?usp=sharing"><img src="assets/btn-resume.svg" height="44" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/harman-developer/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://calendly.com/preetsinghharman27"><img src="assets/btn-call.svg" height="44" alt="Book a call" /></a>
+  <a href="mailto:harman@harmanita.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
+  <a href="https://www.youtube.com/@HarmanDeveloper"><img src="assets/btn-youtube.svg" height="44" alt="YouTube" /></a>
+  <a href="https://x.com/harmanpreet277"><img src="assets/btn-x.svg" height="44" alt="X" /></a>
+  <a href="https://discord.gg/wQ9dVqwPzx"><img src="assets/btn-discord.svg" height="44" alt="Discord" /></a>
 </p>
 
----
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="assets/stats-narrow.svg" /><img src="assets/stats.svg" width="100%" alt="5,000+ downloads of Scolect, 1,000+ people use my apps, 100+ stars on GitHub, 3 hackathon awards" /></picture>
+</p>
 
-### 📬 Connect
+<h2 align="center">Selected work</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/harman-developer)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@HarmanDeveloper)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/harmanpreet277)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.gg/wQ9dVqwPzx)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://harman.vercel.app)
+<p align="center">
+  <a href="https://harmanita.com/work/screentime"><img src="assets/card-screentime.svg" width="410" alt="Scolect: screen time and productivity tracker for Windows, macOS and Chrome. 5,000+ downloads." /></a>
+  <a href="https://harmanita.com/work/cocivil"><img src="assets/card-cocivil.svg" width="410" alt="CoCivil: plain-English questions about Toronto parcels become zoning analysis and 3D massing." /></a>
+  <a href="https://harmanita.com/work/madfeed"><img src="assets/card-madfeed.svg" width="410" alt="madfeed: customer conversations in; cited, prioritised requests out." /></a>
+  <a href="https://harmanita.com/work/razeqa"><img src="assets/card-razeqa.svg" width="410" alt="RazeQA: tests a coding agent's pull request in a real browser and returns proof." /></a>
+  <a href="https://harmanita.com/work/pingroute"><img src="assets/card-pingroute.svg" width="410" alt="PingRoute: traceroute and ping in one app, with live latency, jitter and packet loss." /></a>
+  <a href="https://harmanita.com/work/ranmap"><img src="assets/card-ranmap.svg" width="410" alt="Ranmap: a social road-trip app where the whole crew shares one live 3D map." /></a>
+</p>
+
+<p align="center"><a href="https://harmanita.com/work"><b>See all 28 projects on harmanita.com</b></a></p>
+
+<h2 align="center">Built under a deadline</h2>
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="assets/wins-narrow.svg" /><img src="assets/wins.svg" width="100%" alt="Winner, Google Build with AI at Hack Canada 2026. Honourable mention, Anthropic Hackathon at the University of Toronto. 1st place, MUES Hackathon at Toronto Metropolitan University." /></picture>
+</p>
+
+<h2 align="center">A year of commits</h2>
+
+<p align="center">
+  <img src="assets/skyline.svg" width="100%" alt="My GitHub contributions over the last year, drawn as an isometric city" />
+</p>
+
+<h2 align="center">Toolbox</h2>
+
+<p align="center">
+  <img src="assets/toolbox.svg" width="100%" alt="TypeScript, Python, Go, Rust, C++, Dart, Swift, Next.js, React, Flutter, LangGraph, RAG, FastAPI, Node.js, AWS, Google Cloud, Docker, Kubernetes, PostgreSQL, Redis and more" />
+</p>
+
+<details>
+<summary><b>The plain-text version</b></summary>
+<br />
+
+<p>I'm a software engineer in the Greater Toronto Area, building full-stack and AI products from the database to the last pixel. Open to remote, hybrid and on-site work.</p>
+
+<ul>
+  <li><b>Fellowships:</b> Next Canada, Community Track (Dec 2026 – Apr 2027); NexFellow (Nov – Dec 2026)</li>
+  <li><b>Before:</b> Full Stack AI Developer Intern at Revvity (May – Aug 2026), where I cut manual invoice entry by 80%</li>
+  <li><b>Studying:</b> Bachelor's in Computer Science (finishing Feb 2027) and a Diploma in Interactive Media Design (Apr 2027)</li>
+  <li><b>Code:</b>
+    <a href="https://github.com/HarmanPreet-Singh-XYT/Scolect-ScreenTimeApp">Scolect</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/CoCivil-AI-Powered-Civil-Development-Platform">CoCivil</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/madfeed">madfeed</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/RazeQA">RazeQA</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/PingRoute">PingRoute</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/ranmap">Ranmap</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/codilay">CodiLay</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/E-Commerce">E-Commerce</a>,
+    <a href="https://github.com/HarmanPreet-Singh-XYT/Anthropic_Hackathon_2025">ScholarMatch AI</a>
+  </li>
+  <li><b>Writing:</b> <a href="https://harmanita.com/blog">harmanita.com/blog</a></li>
+</ul>
+</details>
+
+<p align="center">
+  <a href="https://harmanita.com/contact"><img src="assets/footer.svg" width="100%" alt="Hiring, or building something? Let's talk: harman@harmanita.com" /></a>
+</p>

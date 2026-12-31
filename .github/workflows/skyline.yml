@@ -1,0 +1,23 @@
+name: Refresh skyline
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  skyline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/skyline.py
+      - name: Commit if it changed
+        run: |
+          git diff --quiet -- assets/skyline.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh skyline" assets/skyline.svg
+          git push
