@@ -10,7 +10,6 @@
   <a href="mailto:harman@harmanita.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
   <a href="https://www.youtube.com/@HarmanDeveloper"><img src="assets/btn-youtube.svg" height="44" alt="YouTube" /></a>
   <a href="https://x.com/harmanpreet277"><img src="assets/btn-x.svg" height="44" alt="X" /></a>
-  <a href="https://discord.gg/wQ9dVqwPzx"><img src="assets/btn-discord.svg" height="44" alt="Discord" /></a>
 </p>
 
 <p align="center">
